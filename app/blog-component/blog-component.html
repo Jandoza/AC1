@@ -1,0 +1,29 @@
+<p>Like: {{ contador }}</p>
+<button (click)="incrementar()">♡ Curtir</button>
+<br>
+<input (keyup.enter)="adicionarItem ($event)" placeholder="Digite e pressione enter">
+<ul>
+    @for (item of lista; track $index) 
+    {
+    <li>{{ item }}</li>
+    }
+</ul>
+<h1>Palmeiras</h1>
+<h2>Luiz Jandoza</h2>
+
+<img
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsPnUaQ9NGFuXnORyIdTTMVvGvSnHepgOs9A&s">
+<h1>Murilo</h1>
+<p>Murilo Cerqueira Paim, ou apenas Murilo, é um zagueiro do Palmeiras com características como excelente jogo aéreo, firmeza defensiva e um faro de gol que o torna um dos zagueiros mais goleadores do clube, sendo peça importante no time desde 2022. </p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToSDoMd92gRlpFWvRkRogzve_Ha0GmochkTA&s">
+<h1>Gustavo Gomes</h1>
+
+<p>Gustavo Gómez é um zagueiro paraguaio, capitão do Palmeiras, conhecido pela sua força física, bom jogo aéreo e liderança em campo. É o estrangeiro com mais títulos e o zagueiro artilheiro na história do clube, com 41 gols, e também um dos jogadores com mais jogos pelo Palmeiras. Além de suas qualidades defensivas e de finalização, ele é um líder dentro e fora de campo, com um estilo de jogo forte e determinado, sendo considerado um ídolo pela torcida. </p>
+
+<img
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpYm8fKdFZVtJH8iuwtq9fwGDXDztE5h7GxA&s">
+<h1>Flaco</h1>
+<p>Flaco López é um atacante de área do Palmeiras, conhecido pela sua presença física e faro de gol, sendo um bom finalizador e muito forte em jogadas aéreas. Atualmente com 24 anos e de nacionalidade argentina, ele é um centroavante canhoto, com cerca de 1,90m de altura, e tem apresentado sua melhor fase pelo clube, culminando na convocação para a Seleção Argentina. </p>
+
+
